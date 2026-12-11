@@ -99,7 +99,7 @@ See your personalized report for 2025 here:
 These aggregated 2025 stats are [available as JSON][json], and also available for [previous years][tag].
 
 
-[last year blog]: https://wakatime.com/blog/65-wakatime-2023-programming-stats
+[last year blog]: https://wakatime.com/blog/68-wakatime-2024-programming-stats
 [editors section]: https://wakatime.com/blog/70-wakatime-2025-wrapped#top-editors
 [invoicing]: https://wakatime.com/invoicing
 [claude plugin]: https://wakatime.com/claude-code
